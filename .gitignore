@@ -45,6 +45,7 @@
 # Visual Studio cache directory
 .vs/
 .vscode/
+node_modules/
 
 # Gradle cache directory
 .gradle/
